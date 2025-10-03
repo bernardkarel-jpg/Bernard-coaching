@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Burn-out Coaching Bernard</title>
+  <style>
+    :root{
+      --bg:#f6f8fa;         /* frisser, lichter */
+      --card:#ffffff;
+      --text:#1e2a33;
+      --muted:#5b6871;
+      --brand:#0f766e;      /* teal */
+      --brand-weak:#e6f4f3;
+      --chip:#f0f2f5;
+      --shadow: 0 8px 24px rgba(16,24,40,.08);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--text);font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial}
+    .wrap{max-width:1100px;margin:0 auto;padding:32px 20px 80px}
+    header h1{font-size:clamp(32px,5vw,56px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.3px}
+    header p.lead{margin:6px 0 22px;color:var(--muted);font-size:clamp(16px,2.2vw,20px)}
+    .tabs{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0 26px}
+    .tab-btn{border:none;border-radius:999px;background:var(--chip);padding:12px 18px;cursor:pointer;color:#22303a;font-weight:600;box-shadow:none;transition:all .2s}
+    .tab-btn:hover{transform:translateY(-1px)}
+    .tab-btn.active{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px}
+    .grid{display:grid;grid-template-columns: 1.05fr .95fr;gap:28px;align-items:center}
+    .grid img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(15,118,110,.15)}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    h2{font-size:clamp(24px,3.2vw,34px);margin:0 0 14px}
+    h3{font-size:20px;margin:18px 0 6px}
+    ul{margin:0 0 0 18px}
+    /* review ticker */
+    .ticker-wrap{position:sticky;bottom:0;background:var(--card);box-shadow:0 -8px 24px rgba(16,24,40,.08);}
+    .ticker{display:flex;gap:36px;white-space:nowrap;overflow:hidden;padding:12px 14px}
+    .ticker p{display:inline-block;margin:0;animation:slide 18s linear infinite;font-weight:600;color:#134e4a}
+    @keyframes slide{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+    .quote{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--brand-weak);}
+    a.btn{display:inline-block;margin-top:14px;text-decoration:none;background:var(--brand);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700}
+    a.btn.outline{background:transparent;color:var(--brand);box-shadow:inset 0 0 0 2px var(--brand)}
+    footer{margin-top:36px;color:var(--muted);font-size:14px}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>(Burn‑out) Coaching Bernard</h1>
+      <p class="lead">Rust, richting en duurzaam veranderen — 1‑op‑1 coaching & teamcoaching in Amsterdam en omgeving (en online).</p>
+      <nav class="tabs" role="tablist" aria-label="Hoofdnavigatie">
+        <button class="tab-btn active" data-tab="home">Home</button>
+        <button class="tab-btn" data-tab="aanbod">Aanbod</button>
+        <button class="tab-btn" data-tab="werkwijze">Werkwijze</button>
+        <button class="tab-btn" data-tab="over">Over</button>
+        <button class="tab-btn" data-tab="tarieven">Tarieven</button>
+        <button class="tab-btn" data-tab="contact">Contact</button>
+      </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="card">
+      <div class="grid">
+        <img src="home.jpg" alt="Zwart‑wit landschap (plaats je eigen home.jpg)">
+        <div>
+          <h2>Wanneer vastlopen een kans wordt om jezelf terug te vinden</h2>
+          <p>Herken je dit? Je zet je volledig in voor je werk. Deadlines haal je, je team kan op je rekenen en je manager weet dat jij dat extra project wel oppakt. En toch… ergens voelt het niet meer goed.</p>
+          <h3>Misschien herken je dit:</h3>
+          <ul>
+            <li>Je zei ‘ja’ terwijl je eigenlijk ‘nee’ bedoelde.</li>
+            <li>Je lachte mee om dat grapje, maar het raakte je.</li>
+            <li>Een buitensporige reactie liet je koud op papier, maar vanbinnen knaagde het.</li>
+          </ul>
+          <p>Langzaam maar zeker kwam je verder van jezelf te staan — in je werk en misschien ook privé. Je past je aan, je houdt je groot, en verliest onderweg energie, plezier en authenticiteit.</p>
+          <h3>Burn‑out is meer dan ‘te veel werk’</h3>
+          <p>Burn‑out is geen eindpunt, maar een signaal. Het confronteert je met hoe je jarenlang leefde en werkte. Het vraagt om stil te staan en opnieuw richting te kiezen — in werk én leven.</p>
+          <h3>Wat nodig is</h3>
+          <p>Tijd, begrip en vooral moed. De moed om het anders te doen. Om onder ogen te zien wat je al lang wegduwt. Om weer dichter bij je authentieke zelf te komen.</p>
+          <h3>Wat ik bied</h3>
+          <p>Ik begeleid professionals die vastlopen of in een burn‑out zitten. We onderzoeken wat je energie kost, wat je hebt weggestopt en vooral: hoe jij weer duurzaam vanuit jouw kracht kunt werken en leven.</p>
+          <a class="btn" href="#contact">Plan een (gratis) intake</a>
+          <a class="btn outline" href="#aanbod">Bekijk aanbod</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AANBOD -->
+    <section id="aanbod" class="card" hidden>
+      <h2>Aanbod</h2>
+      <ul>
+        <li><strong>1‑op‑1 coaching</strong> (burn‑out / stress / betekenis) — ruimte voor vermoeidheid, twijfel en verlangen. We vertragen, voelen en kiezen.</li>
+        <li><strong>Leiderschapscoaching</strong> — voor professionals en managers die willen sturen zonder zichzelf te verliezen.</li>
+        <li><strong>Teamcoaching</strong> — helderheid in patronen, veiligheid en richting in samenwerking.</li>
+      </ul>
+      <p class="muted">Sessies in Amsterdam e.o. of online. Trajecten voor organisaties op aanvraag.</p>
+    </section>
+
+    <!-- WERKWIJZE -->
+    <section id="werkwijze" class="card" hidden>
+      <h2>Werkwijze</h2>
+      <ol>
+        <li><strong>Intake (gratis, 20–30 min)</strong> — even landen en afstemmen.</li>
+        <li><strong>Doelen en kompas</strong> — wat dient nu?</li>
+        <li><strong>Verdieping & oefening</strong> — lijf, hoofd en hart betrekken.</li>
+        <li><strong>Borging</strong> — duurzaam ritme en volgende stap.</li>
+      </ol>
+    </section>
+
+    <!-- OVER -->
+    <section id="over" class="card" hidden>
+      <div class="grid">
+        <img src="bernard.jpg" alt="Bernard Karel (plaats je eigen bernard.jpg)">
+        <div>
+          <h2>Over Bernard Karel</h2>
+          <p>Ik ben 44 en woon in Amsterdam. Ik begeleid al jaren professionals 1‑op‑1 en teams binnen een grote corporate omgeving. De laatste jaren werkte ik als (team)coach bij ABN AMRO, waar ik dagelijks mensen begeleidde die hoge verantwoordelijkheid dragen in een dynamische context zoals de Zuidas en Amsterdam in het algemeen.</p>
+          <p>Mijn stijl: nuchter (ik kom uit het oosten), sensitief en duidelijk — warm als het kan, scherp als het moet. Cliëntgericht en systemisch: jij staat centraal, én we kijken naar de dynamiek eromheen (team, organisatie, omgeving).</p>
+          <p>Opleiding: <strong>Post‑HBO Practitioner Coaching</strong> (Coach College de Baak / Europees Instituut), aangevuld met diverse verdiepingen in invloed & communicatie.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARIEVEN -->
+    <section id="tarieven" class="card" hidden>
+      <h2>Tarieven</h2>
+      <ul>
+        <li><strong>Particulier:</strong> €95–€125 per sessie (60–75 min).</li>
+        <li><strong>Zakelijk:</strong> €125–€175 per sessie (excl. btw).</li>
+        <li><strong>Traject op maat:</strong> in overleg (teamcoaching / organisatie).</li>
+      </ul>
+      <p class="muted">Facturatie mogelijk via bedrijf of als particulier. We kiezen wat passend is.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card" hidden>
+      <h2>Contact</h2>
+      <p>Mail: <a href="mailto:info@bernardcoaching.example">info@bernardcoaching.example</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/bernard-karel-6503753">bernard-karel-6503753</a></p>
+    </section>
+
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker">
+        <p><span class="quote">“Bernard laat je landen vóórdat je richting kiest.” — Eva, marketing lead</span></p>
+        <p><span class="quote">“No‑nonsense, warm en scherp. Ik durfde eindelijk eerlijk te zijn.” — Jeroen, teammanager</span></p>
+        <p><span class="quote">“Veilig én direct — precies wat ik nodig had.” — Lotte, consultant</span></p>
+        <p><span class="quote">“Meer rust, meer regie. Aanrader.” — Samir, product owner</span></p>
+      </div>
+    </div>
+
+    <footer>© Bernard Karel — Amsterdam e.o.</footer>
+  </div>
+
+  <script>
+    // Tabs
+    const buttons = document.querySelectorAll('.tab-btn');
+    const sections = [...document.querySelectorAll('section')];
+    function show(tab){
+      sections.forEach(s => s.hidden = (s.id !== tab));
+      buttons.forEach(b => b.classList.toggle('active', b.dataset.tab===tab));
+      history.replaceState(null, '', '#'+tab);
+      window.scrollTo({top:0, behavior:'instant'});
+    }
+    buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.tab)));
+    // On load, respect hash
+    const initial = location.hash?.replace('#','') || 'home';
+    show(initial);
+  </script>
+</body>
+</html>
